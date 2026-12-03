@@ -14,7 +14,7 @@ Online repository for the review article **"Object Detection Paradigms for Fire 
 |---|---|
 | Databases | IEEE Xplore, ScienceDirect, SpringerLink |
 | Publication window | January 2020 to December 2025 |
-| Search date | 2 December 2026 (re-checked 3 December 2026) |
+| Search dates | Last run 25 January 2026 (re-checked 3 December 2026); counts below are from the 3 December 2026 check |
 | Records identified (databases) | 667 |
 | Duplicates removed | 51 |
 | Records from other sources | 69 |
